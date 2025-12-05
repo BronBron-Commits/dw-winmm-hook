@@ -1,0 +1,7 @@
+[target.x86_64-pc-windows-msvc]
+linker = "clang"
+ar = "llvm-lib"
+rustflags = [
+    "-C", "link-arg=/nologo",
+    "-C", "link-arg=/dll",
+]

@@ -1,0 +1,19 @@
+LIBRARY "winmm"
+EXPORTS
+    timeBeginPeriod
+    timeEndPeriod
+    timeGetTime
+    waveOutOpen
+    waveOutClose
+    waveOutWrite
+    mixerGetNumDevs
+    mixerOpen
+    mixerClose
+    mixerGetDevCapsA
+    mixerGetDevCapsW
+    mixerGetLineInfoA
+    mixerGetLineInfoW
+    mixerGetLineControlsA
+    mixerGetLineControlsW
+    PlaySoundA
+    PlaySoundW

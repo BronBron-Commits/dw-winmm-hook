@@ -1,0 +1,9 @@
+[package]
+name = "test_hook"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+windows-sys = { version = "0.52.0", features = [
+    "Win32_Networking_WinInet",
+] }
